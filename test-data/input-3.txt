@@ -1,0 +1,5 @@
+# Create a ship with no torpedo, expecting failure
+GT4500,10,1,10,1
+TORPEDO,SINGLE  # should fail
+TORPEDO,ALL  # should fail
+TORPEDO,ALL #should fail

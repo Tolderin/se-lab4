@@ -1,0 +1,4 @@
+SUCCESS  # <- ship  
+FAIL  # <- TORPEDO fireing all
+FAIL  # <- single
+FAIL
