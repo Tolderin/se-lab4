@@ -1,0 +1,4 @@
+SUCCESS  # <- ship  
+FAIL  # <- 100%fail rate  
+FAIL  # <- should fail  
+FAIL  # <- should fail

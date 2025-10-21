@@ -1,0 +1,4 @@
+SUCCESS  # <- ship  
+SUCCESS  # <- ship  
+SUCCESS  # <- ship  
+FAIL  # <- TORPEDO fireing all, with no munition
